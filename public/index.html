@@ -45,10 +45,14 @@
             <div class="profile-menu hidden" id="profileMenu">
                 <div class="profile-menu-heading">
                     <span class="user-avatar user-avatar-large" id="menuAvatar">M</span>
-                    <div><strong id="menuUserName">Usuário</strong><small id="menuUserEmail">email@exemplo.com</small>
+                    <div>
+                        <strong id="menuUserName">Usuário</strong>
+                        <small id="menuUserEmail">email@exemplo.com</small>
                     </div>
                 </div>
                 <div class="profile-menu-divider"></div>
+                <button type="button" id="openProgressButton" class="logout-button">Minha evolução
+                    <span>📊</span></button>
                 <button type="button" id="logoutButton" class="logout-button">Sair da conta <span>↗</span></button>
             </div>
         </div>
@@ -83,14 +87,6 @@
                     <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=1100&h=1200&fit=crop"
                         alt="Músico tocando guitarra em um ambiente de estúdio">
                 </div>
-                <div class="floating-card floating-card-top">
-                    <span class="floating-icon">♫</span>
-                    <div><strong>Seu próximo acorde</strong><small>Está a um clique de distância</small></div>
-                </div>
-                <div class="floating-card floating-card-bottom">
-                    <span class="sound-bars"><i></i><i></i><i></i><i></i><i></i></span>
-                    <div><strong>Aprenda fazendo</strong><small>Pratique no seu tempo</small></div>
-                </div>
                 <div class="hero-orbit"></div>
             </div>
         </section>
@@ -106,53 +102,62 @@
                 <div><span class="eyebrow">ENCONTRE SEU SOM</span>
                     <h2>Qual instrumento<br>combina com você?</h2>
                 </div>
-                <p>Do primeiro acorde ao seu primeiro solo. Escolha um caminho e comece a explorar.</p>
+                <p>Do primeiro acorde ao seu primeiro solo. Clique em um instrumento para ver sua história e
+                    influências.</p>
             </div>
 
             <div class="instrument-grid">
-                <article class="instrument-card instrument-featured">
+                <article class="instrument-card instrument-featured" data-instrument="guitarra" tabindex="0"
+                    role="button" aria-label="Ver história e artistas de Guitarra">
                     <img src="https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?w=700&h=700&fit=crop"
                         alt="Guitarra elétrica">
                     <div class="card-shade"></div>
                     <div class="instrument-info"><span>01 / CORDAS</span>
-                        <h3>Guitarra</h3><a href="#aprenda">Explorar aulas <b>↗</b></a>
+                        <h3>Guitarra</h3><a href="#aprenda" class="instrument-open-link">História e artistas
+                            <b>↗</b></a>
                     </div>
                 </article>
-                <article class="instrument-card">
+                <article class="instrument-card" data-instrument="bateria" tabindex="0" role="button"
+                    aria-label="Ver história e artistas de Bateria">
                     <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?w=700&h=700&fit=crop"
                         alt="Bateria">
                     <div class="card-shade"></div>
                     <div class="instrument-info"><span>02 / PERCUSSÃO</span>
-                        <h3>Bateria</h3><a href="#aprenda">Explorar aulas <b>↗</b></a>
+                        <h3>Bateria</h3><a href="#aprenda" class="instrument-open-link">História e artistas <b>↗</b></a>
                     </div>
                 </article>
-                <article class="instrument-card">
+                <article class="instrument-card" data-instrument="teclado" tabindex="0" role="button"
+                    aria-label="Ver história e artistas de Teclado">
                     <img src="img/teclado.jpg" alt="Teclado musical em estúdio">
                     <div class="card-shade"></div>
                     <div class="instrument-info"><span>03 / TECLAS</span>
-                        <h3>Teclado</h3><a href="#aprenda">Explorar aulas <b>↗</b></a>
+                        <h3>Teclado</h3><a href="#aprenda" class="instrument-open-link">História e artistas <b>↗</b></a>
                     </div>
                 </article>
-                <article class="instrument-card">
+                <article class="instrument-card" data-instrument="violao" tabindex="0" role="button"
+                    aria-label="Ver história e artistas de Violão">
                     <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=900&h=700&fit=crop"
                         alt="Violão acústico">
                     <div class="card-shade"></div>
                     <div class="instrument-info"><span>04 / CORDAS</span>
-                        <h3>Violão</h3><a href="#aprenda">Explorar aulas <b>↗</b></a>
+                        <h3>Violão</h3><a href="#aprenda" class="instrument-open-link">História e artistas <b>↗</b></a>
                     </div>
                 </article>
-                <article class="instrument-card">
+                <article class="instrument-card" data-instrument="contrabaixo" tabindex="0" role="button"
+                    aria-label="Ver história e artistas de Contrabaixo">
                     <img src="img/baixo.png" alt="Baixo elétrico">
                     <div class="card-shade"></div>
                     <div class="instrument-info"><span>05 / CORDAS</span>
-                        <h3>Contrabaixo</h3><a href="#aprenda">Explorar aulas <b>↗</b></a>
+                        <h3>Contrabaixo</h3><a href="#aprenda" class="instrument-open-link">História e artistas
+                            <b>↗</b></a>
                     </div>
                 </article>
-                <article class="instrument-card">
-                    <img src="img/violino.png" alt="Violinista tocando">
+                <article class="instrument-card" data-instrument="violino" tabindex="0" role="button"
+                    aria-label="Ver história e artistas de Violino">
+                    <img src="img/violino.jpg" alt="Violinista tocando">
                     <div class="card-shade"></div>
                     <div class="instrument-info"><span>06 / CORDAS</span>
-                        <h3>Violino</h3><a href="#aprenda">Explorar aulas <b>↗</b></a>
+                        <h3>Violino</h3><a href="#aprenda" class="instrument-open-link">História e artistas <b>↗</b></a>
                     </div>
                 </article>
             </div>
@@ -167,32 +172,35 @@
                     <p>Construa uma base musical e evolua passo a passo, com conteúdos organizados para você.</p>
                 </div>
                 <div class="learning-grid">
-                    <article class="learning-card">
+                    <article class="learning-card" data-track="primeiros-passos" tabindex="0" role="button"
+                        aria-label="Ver conteúdo de Primeiros passos">
                         <div class="learning-icon">⌁</div><span class="lesson-tag">COMECE AQUI</span>
                         <h3>Primeiros passos</h3>
                         <p>Conheça as partes do instrumento, postura e como começar a praticar.</p>
-                        <a href="#comunidade">Ver conteúdo <span>→</span></a>
+                        <a href="#aprenda" class="track-open-link">Ver conteúdo <span>→</span></a>
                     </article>
-                    <article class="learning-card">
+                    <article class="learning-card" data-track="teoria-musical" tabindex="0" role="button"
+                        aria-label="Ver conteúdo de Teoria musical">
                         <div class="learning-icon">♬</div><span class="lesson-tag">FUNDAMENTOS</span>
                         <h3>Teoria musical</h3>
                         <p>Entenda notas, ritmo, escalas, acordes e como a música funciona.</p>
-                        <a href="#comunidade">Ver conteúdo <span>→</span></a>
+                        <a href="#aprenda" class="track-open-link">Ver conteúdo <span>→</span></a>
                     </article>
-                    <article class="learning-card">
+                    <article class="learning-card" data-track="exercicios-praticos" tabindex="0" role="button"
+                        aria-label="Ver conteúdo de Exercícios práticos">
                         <div class="learning-icon">✳</div><span class="lesson-tag">MÃO NA MASSA</span>
                         <h3>Exercícios práticos</h3>
                         <p>Treine coordenação, percepção musical e desenvolva sua técnica.</p>
-                        <a href="#comunidade">Ver conteúdo <span>→</span></a>
+                        <a href="#aprenda" class="track-open-link">Ver conteúdo <span>→</span></a>
                     </article>
                 </div>
             </div>
         </section>
 
         <section class="community-section section-wrap" id="comunidade">
-            <div class="community-image"><img
-                    src="https://images.unsplash.com/photo-1524368527973-6f3d3b3b6c1a?w=1000&h=900&fit=crop"
-                    alt="Pessoas tocando música juntas"></div>
+            <div class="community-image">
+                <img src="img/comunidade.jpg" alt="Pessoas tocando música juntas">
+            </div>
             <div class="community-copy"><span class="eyebrow">MÚSICA É CONEXÃO</span>
                 <h2>Aprenda. Pratique.<br><span class="gradient-text">Faça acontecer.</span></h2>
                 <p>A música fica ainda melhor quando compartilhada. Entre para a comunidade MusicLab e dê o próximo
@@ -209,7 +217,7 @@
         <a href="#inicio">Voltar ao topo ↑</a>
     </footer>
 
-    <!-- Login e cadastro demonstrativos. As contas ficam salvas somente neste navegador. -->
+    <!-- Login e cadastro demonstrativos com base em users.json + localStorage -->
     <div class="modal-backdrop" id="authModal" aria-hidden="true">
         <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
             <button class="modal-close" id="closeModal" aria-label="Fechar">×</button>
@@ -232,8 +240,133 @@
             </form>
             <p class="auth-switch" id="authSwitch">Ainda não tem conta? <button type="button" id="switchAuth">Criar
                     conta</button></p>
-            <p class="demo-note">Modo demonstração: sua conta fica salva neste navegador. Não use uma senha pessoal ou
-                importante. Ainda não há servidor nem envio de e-mails.</p>
+            <p class="demo-note">Modo demonstração: usuários iniciais vêm de users.json e alterações ficam salvas neste
+                navegador.</p>
+        </section>
+    </div>
+
+    <!-- Painel individual de evolução do usuário -->
+    <div class="modal-backdrop" id="progressModal" aria-hidden="true">
+        <section class="auth-modal progress-modal" role="dialog" aria-modal="true" aria-labelledby="progressTitle">
+            <button class="modal-close" id="closeProgressModal" aria-label="Fechar">×</button>
+            <div class="progress-header-row">
+                <span class="user-avatar user-avatar-large" id="progressAvatar">M</span>
+                <div>
+                    <span class="eyebrow">PAINEL DO ALUNO</span>
+                    <h2 id="progressTitle">Sua evolução</h2>
+                </div>
+            </div>
+            <p class="auth-subtitle" id="progressSubtitle">Acompanhe suas aulas concluídas e seu ritmo.</p>
+
+            <div class="progress-summary">
+                <div class="progress-meta">
+                    <span id="progressInstrument">Instrumento: —</span>
+                    <strong id="progressPercent">0%</strong>
+                </div>
+                <div class="progress-bar-track">
+                    <div class="progress-bar-fill" id="progressBarFill"></div>
+                </div>
+                <small id="progressLessonsCount">0 de 0 aulas concluídas</small>
+            </div>
+
+            <div class="stats-mini-grid">
+                <div class="stat-mini-box">
+                    <strong id="progressMinutes">0 min</strong>
+                    <span>Tempo praticado</span>
+                </div>
+                <div class="stat-mini-box">
+                    <strong id="progressStreak">0 dias</strong>
+                    <span>Sequência</span>
+                </div>
+                <div class="stat-mini-box">
+                    <strong id="progressLevel">—</strong>
+                    <span>Nível atual</span>
+                </div>
+            </div>
+
+            <div class="recent-lessons-box">
+                <strong>Últimas aulas / tópicos</strong>
+                <ul id="progressLessonsList"></ul>
+            </div>
+
+            <button type="button" class="button auth-submit" id="completeLessonBtn">
+                Concluir próxima aula <span>+1</span>
+            </button>
+        </section>
+    </div>
+
+    <!-- Modal de história e principais artistas de cada instrumento -->
+    <div class="modal-backdrop" id="instrumentModal" aria-hidden="true">
+        <section class="auth-modal instrument-modal" role="dialog" aria-modal="true"
+            aria-labelledby="instrumentModalTitle">
+            <button class="modal-close" id="closeInstrumentModal" aria-label="Fechar">×</button>
+            <div class="instrument-modal-hero">
+                <img id="instrumentModalImg" src="" alt="">
+                <div class="instrument-modal-badge">
+                    <span class="eyebrow" id="instrumentModalCategory">CORDAS</span>
+                    <h2 id="instrumentModalTitle">Instrumento</h2>
+                </div>
+            </div>
+
+            <div class="instrument-history-box">
+                <strong>História do instrumento</strong>
+                <p id="instrumentModalHistory"></p>
+            </div>
+
+            <div class="instrument-artists-box">
+                <strong>Principais artistas e influências</strong>
+                <ul id="instrumentModalArtists" class="artist-list"></ul>
+            </div>
+
+            <div class="instrument-modal-actions">
+                <a href="#aprenda" class="button" id="instrumentGoLessons">Ir para aulas <span>→</span></a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal de conteúdo das trilhas de aprendizagem -->
+    <div class="modal-backdrop" id="trackModal" aria-hidden="true">
+        <section class="auth-modal track-modal" role="dialog" aria-modal="true" aria-labelledby="trackModalTitle">
+            <button class="modal-close" id="closeTrackModal" aria-label="Fechar">×</button>
+            <span class="eyebrow" id="trackModalTag">TRILHA</span>
+            <h2 id="trackModalTitle">Título da trilha</h2>
+            <p class="auth-subtitle" id="trackModalSummary">Resumo da trilha.</p>
+
+            <div class="track-instrument-bar">
+                <div class="track-instrument-select-wrap">
+                    <label for="trackInstrumentSelect">Instrumento da trilha</label>
+                    <select id="trackInstrumentSelect" class="track-instrument-select">
+                        <option value="guitarra">Guitarra</option>
+                        <option value="bateria">Bateria</option>
+                        <option value="teclado">Teclado</option>
+                        <option value="violao">Violão</option>
+                        <option value="contrabaixo">Contrabaixo</option>
+                        <option value="violino">Violino</option>
+                    </select>
+                </div>
+                <a id="trackInstrumentVideoLink" class="track-video-pill" href="#" target="_blank"
+                    rel="noopener noreferrer">
+                    Aula iniciante: <strong id="trackInstrumentVideoLabel">Violão</strong> <span>↗</span>
+                </a>
+            </div>
+
+            <div class="track-lessons-box">
+                <strong>4 passos — o que fazer e aulas</strong>
+                <ul id="trackLessonsList" class="track-lessons-list"></ul>
+            </div>
+
+            <div class="track-tip-box">
+                <strong>Dica prática do MusicLab</strong>
+                <p id="trackTipText"></p>
+            </div>
+
+            <p class="form-message" id="trackStatusMsg" role="status"></p>
+
+            <div class="track-modal-actions">
+                <button type="button" class="button" id="trackCompleteBtn">
+                    Marcar aula concluída <span>+1</span>
+                </button>
+            </div>
         </section>
     </div>
 </body>

@@ -1,0 +1,144 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Lucas Mendes",
+      "email": "lucas.mendes@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Violão",
+        "level": "Iniciante",
+        "completedLessons": 2,
+        "totalLessons": 12,
+        "studyMinutes": 45,
+        "streakDays": 3,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Postura e pegada no violão",
+          "Acordes maiores básicos"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "Mariana Silva",
+      "email": "mariana.silva@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Teclado",
+        "level": "Iniciante",
+        "completedLessons": 3,
+        "totalLessons": 12,
+        "studyMinutes": 70,
+        "streakDays": 4,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Notas no teclado e oitavas",
+          "Escala de Dó maior"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "name": "Rafael Costa",
+      "email": "rafael.costa@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Guitarra",
+        "level": "Intermediário",
+        "completedLessons": 6,
+        "totalLessons": 12,
+        "studyMinutes": 150,
+        "streakDays": 6,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Power chords e riffs de rock",
+          "Pentatônica menor no braço"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "name": "Camila Rocha",
+      "email": "camila.rocha@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Violino",
+        "level": "Iniciante",
+        "completedLessons": 2,
+        "totalLessons": 12,
+        "studyMinutes": 50,
+        "streakDays": 2,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Postura do arco e espelho",
+          "Cordas soltas e afinação"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "name": "Bruno Alves",
+      "email": "bruno.alves@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Bateria",
+        "level": "Intermediário",
+        "completedLessons": 5,
+        "totalLessons": 12,
+        "studyMinutes": 125,
+        "streakDays": 5,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Groove básico bumbo, caixa e chimbal",
+          "Viradas com semicolcheias"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "name": "Larissa Nunes",
+      "email": "larissa.nunes@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Contrabaixo",
+        "level": "Iniciante",
+        "completedLessons": 4,
+        "totalLessons": 12,
+        "studyMinutes": 95,
+        "streakDays": 3,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Tônicas e oitavas no groove",
+          "Levada constante com metrônomo"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "name": "Thiago Souza",
+      "email": "thiago.souza@musiclab.edu",
+      "password": "123",
+      "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=120&h=120&fit=crop&crop=faces",
+      "progress": {
+        "instrument": "Violão",
+        "level": "Avançado",
+        "completedLessons": 10,
+        "totalLessons": 12,
+        "studyMinutes": 260,
+        "streakDays": 9,
+        "completedStepIds": [],
+        "recentLessons": [
+          "Harmonia funcional e inversões",
+          "Improvisação em campo harmônico"
+        ]
+      }
+    }
+  ]
+}
