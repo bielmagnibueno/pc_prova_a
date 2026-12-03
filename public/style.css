@@ -542,7 +542,7 @@ h1 {
     font-size: 1.4rem;
 }
 
-/* Modais compactados e com rolagem segura */
+/* Modais */
 .modal-backdrop {
     position: fixed;
     inset: 0;
@@ -570,26 +570,6 @@ h1 {
     background: #121420;
     box-shadow: 0 20px 60px #0009;
     animation: modalIn .22s ease-out;
-    scrollbar-width: thin;
-    scrollbar-color: rgba(155, 117, 255, 0.65) rgba(255, 255, 255, 0.05);
-}
-
-.auth-modal::-webkit-scrollbar {
-    width: 8px;
-}
-
-.auth-modal::-webkit-scrollbar-track {
-    background: rgba(255, 255, 255, 0.04);
-    border-radius: 999px;
-}
-
-.auth-modal::-webkit-scrollbar-thumb {
-    background: rgba(155, 117, 255, 0.65);
-    border-radius: 999px;
-}
-
-.auth-modal::-webkit-scrollbar-thumb:hover {
-    background: rgba(155, 117, 255, 0.9);
 }
 
 @keyframes modalIn {
@@ -820,17 +800,13 @@ h1 {
     color: #b69aff;
 }
 
-/* Modal de evolução do usuário */
-.progress-modal {
-    width: min(100%, 440px);
-}
-
+/* Componentes de progresso reutilizados na página evolucao.html */
 .progress-summary {
-    padding: 12px 14px;
+    padding: 14px 16px;
     border: 1px solid var(--line);
     border-radius: 10px;
     background: #0b0d15;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
 }
 
 .progress-meta {
@@ -838,7 +814,7 @@ h1 {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 8px;
-    font-size: 0.82rem;
+    font-size: 0.84rem;
 }
 
 .progress-meta strong {
@@ -870,12 +846,12 @@ h1 {
 .stats-mini-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-    margin-bottom: 12px;
+    gap: 10px;
+    margin-bottom: 14px;
 }
 
 .stat-mini-box {
-    padding: 10px 8px;
+    padding: 12px 10px;
     border: 1px solid var(--line);
     border-radius: 9px;
     background: rgba(255, 255, 255, 0.025);
@@ -884,25 +860,25 @@ h1 {
 
 .stat-mini-box strong {
     display: block;
-    font-size: 0.88rem;
+    font-size: 0.94rem;
     color: #f5f5fb;
 }
 
 .stat-mini-box span {
     color: var(--muted);
-    font-size: 0.7rem;
+    font-size: 0.72rem;
 }
 
 .recent-lessons-box {
     border: 1px solid var(--line);
     border-radius: 10px;
-    padding: 10px 12px;
+    padding: 12px 14px;
     background: #0b0d15;
 }
 
 .recent-lessons-box strong {
     display: block;
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: #d9d7e4;
     margin-bottom: 6px;
 }
@@ -914,8 +890,166 @@ h1 {
 
 .recent-lessons-box li {
     color: var(--muted);
-    font-size: 0.76rem;
+    font-size: 0.78rem;
     margin-bottom: 4px;
+}
+
+/* Página dedicada evolucao.html */
+.evo-page {
+    padding-top: 38px;
+    padding-bottom: 72px;
+    display: grid;
+    gap: 44px;
+}
+
+.evo-guest-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 22px 26px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+}
+
+.evo-guest-banner h2 {
+    margin: 8px 0 4px;
+    font-size: 1.45rem;
+}
+
+.evo-guest-banner p {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.evo-my-card {
+    padding: 26px;
+    border: 1px solid rgba(155, 117, 255, 0.25);
+    border-radius: 16px;
+    background: radial-gradient(circle at top right, rgba(155, 117, 255, 0.1), transparent 45%), var(--surface);
+}
+
+.evo-my-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.evo-my-identity {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.evo-avatar-xl {
+    width: 66px;
+    height: 66px;
+    font-size: 1.5rem;
+    border: 2px solid rgba(155, 117, 255, 0.45);
+}
+
+.evo-my-identity h1 {
+    margin: 4px 0 2px;
+    font-size: clamp(24px, 2.6vw, 32px);
+}
+
+.evo-my-identity p {
+    color: var(--muted);
+    font-size: 0.84rem;
+}
+
+.evo-my-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.students-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.student-card {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.student-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(155, 117, 255, 0.45);
+}
+
+.student-card-me {
+    border-color: rgba(155, 117, 255, 0.55);
+    background: linear-gradient(160deg, rgba(155, 117, 255, 0.08), var(--surface) 65%);
+}
+
+.student-card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.student-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 1.15rem;
+}
+
+.student-meta {
+    min-width: 0;
+    flex: 1;
+}
+
+.student-name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.student-name-row strong {
+    font-size: 0.95rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.student-you-badge {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(155, 117, 255, 0.2);
+    color: #c7b4ff;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.student-meta small {
+    display: block;
+    color: var(--muted);
+    font-size: 0.78rem;
+    margin-top: 2px;
+}
+
+.student-stats-row {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.76rem;
 }
 
 /* Modal de instrumentos */
@@ -1042,27 +1176,169 @@ h1 {
     background: #121420;
 }
 
-/* Responsividade */
+/* Trilhas */
+.learning-card[data-track] {
+    cursor: pointer;
+}
+
+.track-modal {
+    width: min(100%, 520px);
+}
+
+.track-lessons-box,
+.track-tip-box {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: #0b0d15;
+    margin-bottom: 10px;
+}
+
+.track-lessons-box strong,
+.track-tip-box strong {
+    display: block;
+    font-size: 0.78rem;
+    color: #c3b2ff;
+    margin-bottom: 7px;
+}
+
+.track-lessons-list {
+    list-style: none;
+    display: grid;
+    gap: 6px;
+}
+
+.track-lessons-list li {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: #121420;
+}
+
+.track-tip-box p {
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.track-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+.track-instrument-bar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #0b0d15;
+}
+
+.track-instrument-select-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 150px;
+}
+
+.track-instrument-select-wrap label {
+    font-size: 0.72rem;
+    color: var(--muted);
+}
+
+.track-instrument-select {
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: #121420;
+    color: var(--text);
+    font-size: 0.8rem;
+    outline: 0;
+}
+
+.track-video-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(155, 117, 255, 0.14);
+    border: 1px solid rgba(155, 117, 255, 0.35);
+    color: #e6dfff;
+    font-size: 0.76rem;
+}
+
+.track-step-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.track-step-head strong {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.8rem;
+}
+
+.track-yt-link {
+    color: #b69aff;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.track-step-action {
+    color: var(--muted);
+    font-size: 0.75rem;
+    line-height: 1.45;
+}
+
+.track-step-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.track-step-check {
+    padding: 4px 9px;
+    border-radius: 6px;
+    border: 1px solid rgba(155, 117, 255, 0.45);
+    background: rgba(155, 117, 255, 0.14);
+    color: #e6dfff;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.track-step-check.done {
+    border-color: rgba(110, 231, 183, 0.45);
+    background: rgba(16, 185, 129, 0.16);
+    color: #a7f3d0;
+}
+
+.track-step-done {
+    border-color: rgba(16, 185, 129, 0.28) !important;
+}
+
 @media (max-width: 850px) {
-    .topbar {
-        padding: 0 5%;
-    }
-
-    .navigation {
-        gap: 16px;
-    }
-
-    .section-wrap {
-        width: 90%;
+    .students-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .hero {
         min-height: auto;
         gap: 3%;
-    }
-
-    h1 {
-        font-size: clamp(32px, 4.5vw, 44px);
     }
 
     .hero-image {
@@ -1072,10 +1348,6 @@ h1 {
 
     .instrument-card {
         height: 195px;
-    }
-
-    .community-section {
-        gap: 4%;
     }
 }
 
@@ -1097,10 +1369,6 @@ h1 {
         margin-left: auto;
         margin-right: 12px;
         gap: 10px;
-    }
-
-    .header-actions .button {
-        padding: 7px 10px;
     }
 
     .navigation {
@@ -1141,28 +1409,6 @@ h1 {
         justify-content: center;
     }
 
-    .hero-visual {
-        min-height: 310px;
-    }
-
-    .hero-image {
-        height: 290px;
-        width: 76%;
-    }
-
-    .stats-strip {
-        gap: 14px;
-        padding: 16px 5%;
-        flex-wrap: wrap;
-    }
-
-    .content-section,
-    .learning-section,
-    .community-section {
-        padding-top: 52px;
-        padding-bottom: 52px;
-    }
-
     .section-heading {
         display: block;
     }
@@ -1176,33 +1422,11 @@ h1 {
         gap: 10px;
     }
 
-    .instrument-card {
-        height: 175px;
-    }
-
-    .instrument-info {
-        left: 12px;
-        bottom: 12px;
-    }
-
-    .learning-grid {
+    .learning-grid,
+    .students-grid,
+    .community-section,
+    .artist-list {
         grid-template-columns: 1fr;
-    }
-
-    .learning-card {
-        min-height: 0;
-    }
-
-    .learning-card p {
-        min-height: 0;
-    }
-
-    .community-section {
-        grid-template-columns: 1fr;
-    }
-
-    .community-image {
-        height: 220px;
     }
 
     .footer {
@@ -1215,233 +1439,4 @@ h1 {
         order: 3;
         width: 100%;
     }
-
-    .auth-modal {
-        padding: 18px;
-    }
-
-    .instrument-modal {
-        padding: 0;
-    }
-
-    .artist-list {
-        grid-template-columns: 1fr;
-    }
-
-    .user-profile-button {
-        gap: 6px;
-        padding-right: 7px;
-    }
-
-    .user-display-name {
-        max-width: 75px;
-    }
-
-    .user-avatar {
-        width: 28px;
-        height: 28px;
-    }
-}
-
-.learning-card[data-track] {
-    cursor: pointer;
-}
-
-.track-modal {
-    width: min(100%, 470px);
-}
-
-.track-lessons-box,
-.track-tip-box {
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 11px 13px;
-    background: #0b0d15;
-    margin-bottom: 10px;
-}
-
-.track-lessons-box strong,
-.track-tip-box strong {
-    display: block;
-    font-size: 0.78rem;
-    color: #c3b2ff;
-    margin-bottom: 7px;
-}
-
-.track-lessons-list {
-    list-style: none;
-    display: grid;
-    gap: 6px;
-}
-
-.track-lessons-list li {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    padding: 8px 10px;
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    background: #121420;
-}
-
-.track-lessons-list li strong {
-    margin: 0;
-    color: var(--text);
-    font-size: 0.78rem;
-    font-weight: 600;
-}
-
-.track-lessons-list li span {
-    color: #a991ff;
-    font-size: 0.7rem;
-    white-space: nowrap;
-}
-
-.track-tip-box p {
-    color: var(--muted);
-    font-size: 0.78rem;
-    line-height: 1.5;
-}
-
-.track-modal-actions {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: 8px;
-}
-
-.track-modal {
-    width: min(100%, 520px);
-}
-
-.track-instrument-bar {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 10px;
-    flex-wrap: wrap;
-    padding: 10px 12px;
-    margin-bottom: 10px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: #0b0d15;
-}
-
-.track-instrument-select-wrap {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    min-width: 150px;
-}
-
-.track-instrument-select-wrap label {
-    font-size: 0.72rem;
-    color: var(--muted);
-}
-
-.track-instrument-select {
-    padding: 7px 10px;
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    background: #121420;
-    color: var(--text);
-    font-size: 0.8rem;
-    outline: 0;
-}
-
-.track-instrument-select:focus {
-    border-color: #9879ff;
-}
-
-.track-video-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 8px 12px;
-    border-radius: 8px;
-    background: rgba(155, 117, 255, 0.14);
-    border: 1px solid rgba(155, 117, 255, 0.35);
-    color: #e6dfff;
-    font-size: 0.76rem;
-    transition: 0.2s;
-}
-
-.track-video-pill:hover {
-    background: rgba(155, 117, 255, 0.24);
-}
-
-.track-video-pill strong {
-    color: #c3b2ff;
-}
-
-.track-lessons-list li {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 5px;
-    padding: 9px 11px;
-}
-
-.track-step-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.track-step-head strong {
-    margin: 0;
-    color: var(--text);
-    font-size: 0.8rem;
-}
-
-.track-yt-link {
-    color: #b69aff;
-    font-size: 0.72rem;
-    font-weight: 700;
-    white-space: nowrap;
-}
-
-.track-yt-link:hover {
-    text-decoration: underline;
-    color: #d5c4ff;
-}
-
-.track-step-action {
-    color: var(--muted);
-    font-size: 0.75rem;
-    line-height: 1.45;
-}
-
-.track-step-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.track-step-check {
-    padding: 4px 9px;
-    border-radius: 6px;
-    border: 1px solid rgba(155, 117, 255, 0.45);
-    background: rgba(155, 117, 255, 0.14);
-    color: #e6dfff;
-    font-size: 0.7rem;
-    font-weight: 700;
-    transition: 0.2s;
-}
-
-.track-step-check:hover {
-    background: rgba(155, 117, 255, 0.28);
-}
-
-.track-step-check.done {
-    border-color: rgba(110, 231, 183, 0.45);
-    background: rgba(16, 185, 129, 0.16);
-    color: #a7f3d0;
-}
-
-.track-step-done {
-    border-color: rgba(16, 185, 129, 0.28) !important;
 }

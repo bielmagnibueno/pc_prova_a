@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MusicLab: painel de evolução individual e comunidade de alunos.">
+    <title>MusicLab | Evolução e Alunos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="evolucao.js" defer></script>
+</head>
+
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html#inicio" aria-label="MusicLab início">
+            <span class="brand-mark">♫</span><span>music<span class="brand-accent">lab</span></span>
+        </a>
+
+        <nav class="navigation">
+            <a class="nav-link" href="index.html#inicio">Início</a>
+            <a class="nav-link" href="index.html#instrumentos">Instrumentos</a>
+            <a class="nav-link" href="index.html#aprenda">Aprenda</a>
+            <a class="nav-link active" href="evolucao.html">Evolução</a>
+        </nav>
+
+        <div class="header-actions" id="evoHeaderActions">
+            <a class="button button-small" href="index.html#inicio">Voltar ao site <span>←</span></a>
+        </div>
+
+        <div class="user-area hidden" id="evoUserArea">
+            <a class="user-profile-button" href="index.html#inicio" title="Voltar para a página inicial">
+                <span class="user-avatar" id="evoHeaderAvatar">M</span>
+                <span class="user-display-name" id="evoHeaderUserName">Aluno</span>
+                <span class="profile-chevron">←</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="section-wrap evo-page">
+        <!-- Aviso caso ninguém esteja logado -->
+        <section class="evo-guest-banner hidden" id="evoGuestBanner">
+            <div>
+                <span class="eyebrow">MODO VISITANTE</span>
+                <h2>Entre na sua conta para acompanhar sua evolução individual.</h2>
+                <p>Você ainda pode conferir abaixo o progresso da turma do MusicLab.</p>
+            </div>
+            <a class="button" href="index.html#inicio">Ir para o login <span>↗</span></a>
+        </section>
+
+        <!-- Bloco principal da evolução do aluno logado -->
+        <section class="evo-my-section hidden" id="evoMySection">
+            <div class="evo-my-card">
+                <div class="evo-my-top">
+                    <div class="evo-my-identity">
+                        <span class="user-avatar evo-avatar-xl" id="evoMyAvatar">M</span>
+                        <div>
+                            <span class="eyebrow">SUA EVOLUÇÃO INDIVIDUAL</span>
+                            <h1 id="evoMyName">Aluno</h1>
+                            <p id="evoMyEmail">email@musiclab.edu</p>
+                        </div>
+                    </div>
+                    <div class="evo-my-actions">
+                        <a class="text-link" href="index.html#aprenda">Ir para trilhas <span>↗</span></a>
+                        <button type="button" class="button" id="evoCompleteBtn">
+                            Concluir próxima aula <span>+1</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="progress-summary evo-my-bar">
+                    <div class="progress-meta">
+                        <span id="evoMyInstrument">Instrumento: —</span>
+                        <strong id="evoMyPercent">0%</strong>
+                    </div>
+                    <div class="progress-bar-track">
+                        <div class="progress-bar-fill" id="evoMyBarFill"></div>
+                    </div>
+                    <small id="evoMyLessonsCount">0 de 12 aulas concluídas</small>
+                </div>
+
+                <div class="stats-mini-grid">
+                    <div class="stat-mini-box">
+                        <strong id="evoMyMinutes">0 min</strong>
+                        <span>Tempo praticado</span>
+                    </div>
+                    <div class="stat-mini-box">
+                        <strong id="evoMyStreak">0 dias</strong>
+                        <span>Sequência</span>
+                    </div>
+                    <div class="stat-mini-box">
+                        <strong id="evoMyLevel">Iniciante</strong>
+                        <span>Nível atual</span>
+                    </div>
+                </div>
+
+                <div class="recent-lessons-box">
+                    <strong>Últimas aulas e passos concluídos</strong>
+                    <ul id="evoMyLessonsList"></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria com foto e progresso de todas as pessoas -->
+        <section class="evo-students-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">COMUNIDADE MUSICLAB</span>
+                    <h2>Evolução dos <span class="gradient-text">alunos</span></h2>
+                </div>
+                <p>Acompanhe o instrumento, nível e avanço de cada estudante da plataforma.</p>
+            </div>
+
+            <div class="students-grid" id="studentsGrid"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="brand" href="index.html#inicio"><span class="brand-mark">♫</span><span>music<span
+                    class="brand-accent">lab</span></span></a>
+        <p>Feito para quem sente a música. © <span id="year"></span> MusicLab.</p>
+        <a href="index.html#inicio">Voltar ao início ↑</a>
+    </footer>
+</body>
+
+</html>
